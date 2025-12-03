@@ -108,4 +108,4 @@ Georgios Psaropoulos, Thomas Legler, Norman May, and Anastasia Ailamaki. 2017. I
 1. 姓名，学号和班级；
 2. 三个小节，分别记录你为了实现三个子任务所添加到代码，并对代码进行详细的注释；每个子任务都有实验报告的额外要求，请阅读上面的文本；
 3. 记录你在完成本实验的过程中，与哪些同学进行了交流，查阅了哪些网站或者代码；
-4. 总结和感想。
+4. 总结和感想。# coroutine-lab
